@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <meta charset="UTF-8">
+    <title>Surprise for Irdina</title>
+    <style>
+        body {
+            margin: 0;
+            padding: 0;
+            font-family: 'Arial', sans-serif;
+            /* Background love: image */
+            background: url('https://i.ibb.co/3S5QvJz/love-background.jpg') no-repeat center center fixed;
+            background-size: cover;
+            color: white;
+            text-align: center;
+        }
+        .container {
+            position: absolute;
+            top: 50%;
+            left: 50%;
+            transform: translate(-50%, -50%);
+        }
+        h1 {
+            font-size: 3em;
+            margin-bottom: 20px;
+            text-shadow: 2px 2px 5px #000;
+        }
+        button {
+            padding: 15px 30px;
+            font-size: 1.5em;
+            border: none;
+            border-radius: 10px;
+            cursor: pointer;
+            background-color: pink;
+            color: white;
+        }
+        p {
+            font-size: 2em;
+            margin-top: 30px;
+            display: none;
+            text-shadow: 2px 2px 5px #000;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>Selamat datang Irdina yang ku cintai 💖</h1>
+        <button onclick="startLove()">Start</button>
+        <p id="loveText">
+            I love you 💘<br>
+            Kita
